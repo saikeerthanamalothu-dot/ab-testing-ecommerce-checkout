@@ -1,0 +1,32 @@
+KPI,Value,Unit
+Control CVR,3.435,%
+Treatment CVR,5.69,%
+CVR Lift (absolute),2.255,pp
+CVR Lift (relative),65.6,%
+Control AOV,91.11,$
+Treatment AOV,97.52,$
+AOV Lift,6.41,$
+Monthly Rev Uplift,1209563.0,$
+Annual Rev Uplift,14514753.0,$
+Net Annual Profit,6057196.0,$
+Payback Period,1.0,days
+Odds Ratio,1.7,x
+P-Value CVR,0.0,
+Control Return Rate,9.461,%
+Treatment Return Rate,7.03,%
+Control Session (s),184.8,s
+Treatment Session (s),162.6,s
+Control N,20000.0,users
+Treatment N,20000.0,users
+Control Conversions,687.0,conversions
+Treatment Conversions,1138.0,conversions
+CVR Lift (absolute),2.255,pp
+Treatment CVR CI Low,5.369,%
+Treatment CVR CI High,6.011,%
+Lift CI Low,1.847,pp
+Lift CI High,2.663,pp
+Statistical Power,99.9,%
+Min Detectable Effect,0.5,pp
+Odds Ratio,1.7,x
+Odds Ratio CI Low,1.55,x
+Odds Ratio CI High,1.88,x

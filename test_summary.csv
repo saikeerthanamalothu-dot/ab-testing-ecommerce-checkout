@@ -1,0 +1,6 @@
+Metric,Control,Treatment,Lift,P_Value,Significant
+Conversion Rate,3.435%,5.690%,+2.255%,0.000000,YES
+Average Order Value,$91.11,$97.52,+$6.41,0.000114,YES
+Revenue Per Visitor,$3.1296,$5.5487,+$2.4191,0.000000,YES
+Return Rate,9.461%,7.030%,-2.432%,0.031378,GUARDRAIL SAFE
+Session Duration (s),184.8s,162.6s,-22.3s,0.000000,GUARDRAIL SAFE

@@ -1,0 +1,10 @@
+{
+  "monthly_rev_uplift": 1209562.75,
+  "annual_rev_uplift": 14514753.0,
+  "annual_profit_uplift": 6096196.26,
+  "net_annual_profit": 6057196.26,
+  "payback_days": 1.0,
+  "extra_conv_monthly": 11275.0,
+  "rev_ci_low": 10804463.04,
+  "rev_ci_high": 15583514.46
+}
